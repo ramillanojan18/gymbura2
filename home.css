@@ -1,0 +1,70 @@
+.hero {
+    background-image: url('../img/gym-bg-home.jpg'); /* Replace with your gym image */
+    background-size: cover;
+    background-position: center;
+    padding: 150px 0; /* Tall for desktop */
+    text-align: center;
+    position: relative;
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(18, 18, 18, 0.6); /* Dark overlay for readability */
+}
+
+.hero h1 {
+    font-size: 3.5rem;
+    color: #ffffff;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5); /* Shadow for contrast */
+    position: relative;
+    z-index: 1;
+}
+
+.hero p {
+    font-size: 1.5rem;
+    color: #e0e0e0;
+    margin-bottom: 30px;
+    position: relative;
+    z-index: 1;
+}
+
+.hero .btn-primary {
+    position: relative;
+    z-index: 1;
+}
+
+/* Intro Content */
+.intro-section {
+    padding: 60px 0;
+}
+
+.intro-section h2 {
+    color: #ff0000; /* Red heading */
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+.intro-section p {
+    color: #e0e0e0;
+}
+
+/* Responsive for Phones */
+@media (max-width: 576px) {
+    .hero {
+        padding: 100px 0; /* Shorter on phones */
+    }
+    .hero h1 {
+        font-size: 2.5rem;
+    }
+    .hero p {
+        font-size: 1.2rem;
+    }
+    .intro-section {
+        padding: 40px 0;
+    }
+}
